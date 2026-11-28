@@ -1,0 +1,73 @@
+╔══════════════════════════════════════════════════════════════════╗
+║           POS FERIAS - SISTEMA DE PUNTO DE VENTA                 ║
+║              Para Ferias Moviles de Perfumes                     ║
+╚══════════════════════════════════════════════════════════════════╝
+
+══════════════════════════════════════════════════════════════════
+ COMO USAR - MUY FACIL
+══════════════════════════════════════════════════════════════════
+
+1. Haga DOBLE CLIC en "INICIAR.bat"
+
+2. Si es la primera vez:
+   - Si no tiene Python, se abrira la pagina de descarga
+   - Instale Python marcando "Add Python to PATH"
+   - Vuelva a ejecutar INICIAR.bat
+
+3. La primera vez tardara unos minutos en configurarse
+
+4. Las siguientes veces iniciara en segundos
+
+══════════════════════════════════════════════════════════════════
+ DATOS DE ACCESO
+══════════════════════════════════════════════════════════════════
+
+   Usuario:     admin
+   Contrasena:  admin123
+
+   IMPORTANTE: Cambie la contrasena despues del primer inicio.
+
+══════════════════════════════════════════════════════════════════
+ SI TIENE PROBLEMAS
+══════════════════════════════════════════════════════════════════
+
+1. Ejecute "DIAGNOSTICO.bat" para ver que esta mal
+
+2. Si la ventana se cierra rapido:
+   - Ahora deberia mostrar el error antes de cerrarse
+   - Tome una captura de pantalla del error
+
+3. Si dice "Python no encontrado":
+   - Instale Python desde python.org/downloads
+   - IMPORTANTE: Marque "Add Python to PATH" al instalar
+   - Reinicie su PC despues de instalar
+
+4. Si dice "No se pudieron instalar dependencias":
+   - Verifique que tiene conexion a internet
+   - Elimine la carpeta "venv" y ejecute de nuevo
+
+5. Si el antivirus lo bloquea:
+   - Agregue esta carpeta a las exclusiones
+
+══════════════════════════════════════════════════════════════════
+ CARACTERISTICAS
+══════════════════════════════════════════════════════════════════
+
+- Ventas con pistola lectora de codigos EAN
+- Busqueda manual de productos
+- Gestion de productos con carga desde Excel
+- Historial de boletas
+- Reportes y estadisticas
+- Impresion de tickets (ticketera 80mm)
+- Control de usuarios y permisos
+
+══════════════════════════════════════════════════════════════════
+ NOTAS IMPORTANTES
+══════════════════════════════════════════════════════════════════
+
+- La base de datos se guarda en "app\data"
+- NO elimine esa carpeta o perdera sus datos
+- Esta carpeta es portable: puede copiarla a un USB
+- Para respaldo, copie la carpeta "app\data" a otro lugar
+
+══════════════════════════════════════════════════════════════════
